@@ -24,9 +24,9 @@
     '3MAX_and_6MAX_will_share_a_single_leaderboard_SPIN_GOLD': 'Spin & Gold',
   }
   const unlistedGames = new Set([
-    // 'Holdem_AOF',
-    // 'Omaha_AOF',
-    // '3MAX_and_6MAX_will_share_a_single_leaderboard_SPIN_GOLD',
+    'Holdem_AOF',
+    'Omaha_AOF',
+    '3MAX_and_6MAX_will_share_a_single_leaderboard_SPIN_GOLD',
   ])
 
   const stakeLabels = {
